@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5ef">
+  <title>Small Steps — Daily check-in</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="top"><a class="brand" href="#">small steps<span>✳</span></a><span class="local">Saved on this device</span></header>
+    <section class="intro"><p class="eyebrow">A MOMENT FOR YOU</p><h1>How are you,<br><em>really?</em></h1><p>A quiet place to check in with your mood and energy. No streaks, no pressure.</p></section>
+    <form id="checkin-form" class="card">
+      <label for="date">Today</label><input id="date" name="date" type="date" required>
+      <fieldset><legend>How does your mood feel?</legend><div class="choices mood" role="radiogroup" aria-label="Mood">
+        <label><input type="radio" name="mood" value="1" required><span>😞<small>Low</small></span></label>
+        <label><input type="radio" name="mood" value="2"><span>🙁<small>Wobbly</small></span></label>
+        <label><input type="radio" name="mood" value="3"><span>😐<small>Okay</small></span></label>
+        <label><input type="radio" name="mood" value="4"><span>🙂<small>Good</small></span></label>
+        <label><input type="radio" name="mood" value="5"><span>😊<small>Bright</small></span></label>
+      </div></fieldset>
+      <fieldset><legend>And your energy?</legend><div class="choices energy" role="radiogroup" aria-label="Energy">
+        <label><input type="radio" name="energy" value="1" required><span>Very low</span></label>
+        <label><input type="radio" name="energy" value="2"><span>Low</span></label>
+        <label><input type="radio" name="energy" value="3"><span>Steady</span></label>
+        <label><input type="radio" name="energy" value="4"><span>High</span></label>
+        <label><input type="radio" name="energy" value="5"><span>Full</span></label>
+      </div></fieldset>
+      <label for="note">Anything you want to remember? <span class="optional">Optional</span></label>
+      <textarea id="note" name="note" maxlength="280" rows="3" placeholder="A small win, a hard thing, a thought…"></textarea>
+      <button type="submit">Save today’s check-in <span aria-hidden="true">→</span></button><p id="status" class="status" aria-live="polite"></p>
+    </form>
+    <section class="history"><div class="history-head"><div><p class="eyebrow">LOOKING BACK</p><h2>Your recent days</h2></div><button id="export" class="quiet" type="button">Export data</button></div><div id="entries" class="entries"></div><button id="clear" class="clear" type="button">Clear all check-ins</button></section>
+    <footer>Made for reflection, not diagnosis. Your entries stay in this browser.</footer>
+  </main>
+</body>
+</html>

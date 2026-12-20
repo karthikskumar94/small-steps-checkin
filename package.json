@@ -1,0 +1,7 @@
+{
+  "name": "small-steps-checkin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A private-by-default daily mood and energy check-in",
+  "scripts": { "test": "node --test app.test.js", "start": "node -e \"console.log('Open index.html in a browser, or run: npx serve .')\"" }
+}
