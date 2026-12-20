@@ -14,7 +14,7 @@
 1. **Understand** — Chose low-friction reflection as the problem. Assumed users want a calm experience and control over personal notes.
 2. **Plan** — Set a small scope: date, 1–5 mood and energy, optional 280-character note, recent history, export and clear. Keep it static and local.
 3. **Build** — Created semantic HTML, responsive CSS, vanilla JavaScript storage/rendering, project guidance, setup instructions, and tests.
-4. **Test** — `npm test` runs the Node built-in test runner. Tests cover validation, note limits, replacement/order, malformed storage, deletion, and labels.
+4. **Test** — `npm test` passed: 5 tests, 0 failures, using the Node built-in test runner. Tests cover validation, note limits, replacement/order, malformed storage, deletion, and labels.
 5. **Review** — Reviewed privacy behavior and unsafe text rendering: notes use `textContent`; no app network requests or analytics are present. Google Fonts are an optional external stylesheet; browser fallback fonts work offline. (If strict no-network behavior is required, remove the font import.)
 6. **Document** — Added `README.md`, `AGENTS.md`, and this evidence pack.
 7. **Ship** — Local runnable release is ready by opening `index.html`. Public GitHub repository and hosted URL have not been created.
@@ -28,7 +28,7 @@ This pack records only the project work visible in this conversation. It is not 
 |---|---|---|
 | 2026-12-20 (time not captured) | User supplied the challenge requirements and asked for help. | Conversation prompt |
 | 2026-12-20 (time not captured) | Workspace inspected; found no existing project files. | Initial workspace listing |
-| 2026-12-20 (time not captured) | Selected the private-by-default daily check-in concept and created app, docs, and tests. | Project files in this directory |
+| 2026-12-20 (time not captured) | Selected the private-by-default daily check-in concept and created app, docs, and tests. | Project files in this directory |`r`n| 2026-12-20 (time not captured) | Ran the Node test suite: 5 passed, 0 failed. Initialized a local Git repository and committed the first version (`88e6be9`). | `npm test`; local Git history |
 
 **Model:** The session identifies the assistant as GPT-6.  
 **Reasoning effort:** Not exposed in the conversation.  
@@ -40,7 +40,7 @@ This pack records only the project work visible in this conversation. It is not 
 - [x] Source code, `AGENTS.md`, tests, and setup instructions included
 - [ ] Public GitHub repository URL and meaningful commit history
 - [ ] Workshop attendance date confirmed
-- [ ] Run `npm test` and record the actual result
+- [x] Run `npm test` (5 passed, 0 failed)
 - [ ] Public live URL or runnable release link
 - [ ] Complete and submit the workshop form
 
