@@ -8,7 +8,7 @@
 **Project start:** 2026-12-20 (workspace date; confirm this is within the user's workshop challenge window).  
 **Public repository:** https://github.com/karthikskumar94/small-steps-checkin
 **Runnable release:** Open `index.html` locally; hosted live URL not set up.  
-**Workshop attendance date:** Not provided.
+**Workshop attendance date:** 2026-12-20 (confirmed by the user).
 
 ## Lifecycle stages
 
