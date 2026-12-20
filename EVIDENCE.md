@@ -6,7 +6,8 @@
 **Problem:** It can be hard to notice changes in mood and energy when reflection feels like a chore.  
 **Solution:** A small, dependency-free browser app for a quick daily check-in, with local history, JSON export, and deletion controls.  
 **Project start:** 2026-12-20 (workspace date; confirm this is within the user's workshop challenge window).  
-**Public repository:** https://github.com/karthikskumar94/small-steps-checkin  `r`n**Runnable release:** Open `index.html` locally; hosted live URL not set up.  
+**Public repository:** https://github.com/karthikskumar94/small-steps-checkin
+**Runnable release:** Open `index.html` locally; hosted live URL not set up.  
 **Workshop attendance date:** Not provided.
 
 ## Lifecycle stages

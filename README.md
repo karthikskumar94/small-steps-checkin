@@ -12,4 +12,4 @@ Entries are stored in this browser's localStorage. They are not sent to a server
 
 ## Project status
 
-Built as a one-person workshop challenge project. See `EVIDENCE.md` for the lifecycle record and for the details that still need to be completed before a public submission.
+Built as a one-person workshop challenge project. See `EVIDENCE.md` for the lifecycle record, public repository, and remaining workshop form detail.
