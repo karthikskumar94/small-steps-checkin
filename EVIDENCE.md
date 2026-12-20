@@ -6,7 +6,7 @@
 **Problem:** It can be hard to notice changes in mood and energy when reflection feels like a chore.  
 **Solution:** A small, dependency-free browser app for a quick daily check-in, with local history, JSON export, and deletion controls.  
 **Project start:** 2026-12-20 (workspace date; confirm this is within the user's workshop challenge window).  
-**Repository / live URL:** Not yet published.  
+**Public repository:** https://github.com/karthikskumar94/small-steps-checkin  `r`n**Runnable release:** Open `index.html` locally; hosted live URL not set up.  
 **Workshop attendance date:** Not provided.
 
 ## Lifecycle stages
@@ -17,7 +17,7 @@
 4. **Test** — `npm test` passed: 5 tests, 0 failures, using the Node built-in test runner. Tests cover validation, note limits, replacement/order, malformed storage, deletion, and labels.
 5. **Review** — Reviewed privacy behavior and unsafe text rendering: notes use `textContent`; no app network requests or analytics are present. Google Fonts are an optional external stylesheet; browser fallback fonts work offline. (If strict no-network behavior is required, remove the font import.)
 6. **Document** — Added `README.md`, `AGENTS.md`, and this evidence pack.
-7. **Ship** — Local runnable release is ready by opening `index.html`. Public GitHub repository and hosted URL have not been created.
+7. **Ship** — Published the source and two-commit history to the public repository at https://github.com/karthikskumar94/small-steps-checkin. The app is runnable by opening `index.html`; no separately hosted URL is set up.
 8. **Automate** — `npm test` is a repeatable test command. No GitHub Actions workflow or scheduled task has been set up.
 
 ## Codex session evidence
@@ -38,10 +38,10 @@ This pack records only the project work visible in this conversation. It is not 
 ## Submission checklist
 
 - [x] Source code, `AGENTS.md`, tests, and setup instructions included
-- [ ] Public GitHub repository URL and meaningful commit history
+- [x] Public GitHub repository URL and two commits published
 - [ ] Workshop attendance date confirmed
 - [x] Run `npm test` (5 passed, 0 failed)
-- [ ] Public live URL or runnable release link
+- [x] Runnable release: open `index.html` locally
 - [ ] Complete and submit the workshop form
 
 Do not represent unchecked items as completed. Add actual repository, release, and workshop details after they exist.
